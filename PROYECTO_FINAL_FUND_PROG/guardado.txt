@@ -1,0 +1,11 @@
+===========================================================
+<<<Historial de clientes>>>
+<<<NO SE REGISTRARON CLIENTES>>>
+
+<<<Resumen de ganancias>>>
+     Ganancias por sesiones: $0.0
+    Ganancias por productos: $0.0
+TOTAL GENERAL DE GANANCIAS: $0.0
+===========================================================
+
+
